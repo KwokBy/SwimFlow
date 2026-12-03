@@ -1,0 +1,41 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Xcode & Swift
+DerivedData/
+build/
+*.pbxuser
+!default.pbxuser
+*.mode1v3
+!default.mode1v3
+*.mode2v3
+!default.mode2v3
+*.perspectivev3
+!default.perspectivev3
+xcuserdata/
+*.xccheckout
+*.moved-aside
+*.hmap
+*.ipa
+*.dSYM.zip
+*.dSYM
+*.xcarchive
+*.xcuserstate
+.swiftpm/
+
+# Local private iOS build settings (Team ID / personal AI gateway host)
+*.local.xcconfig
+SwimFlow/Resources/Config.local.xcconfig
+
+# Cloudflare Workers / Node
+cloud/node_modules/
+cloud/.wrangler/
+cloud/.dev.vars
+cloud/dist/
+.env
+.env.*
+!.env.example
+npm-debug.log*

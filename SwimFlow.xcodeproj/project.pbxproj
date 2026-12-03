@@ -1,0 +1,459 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		9E4B6FD96ADB2C85066B7D0F /* SwimFlowApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 857875C325A18D1F776773D3 /* SwimFlowApp.swift */; };
+		3BE810ABECAF14A1370D3C2C /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5EA8FAD3BABFBAE0E973D5A3 /* ContentView.swift */; };
+		D20FB7A48AE52971C47E7B4C /* SwimStroke.swift in Sources */ = {isa = PBXBuildFile; fileRef = 46D97FE638DF5E031B774DA4 /* SwimStroke.swift */; };
+		20E7C195C2D94B9364FA1916 /* SwimPlan.swift in Sources */ = {isa = PBXBuildFile; fileRef = B5BD81A496311A822800B6D2 /* SwimPlan.swift */; };
+		FBEFE0F4247D92046E45DA91 /* SwimTemplates.swift in Sources */ = {isa = PBXBuildFile; fileRef = A5AD962C5B0DB779F497F5E6 /* SwimTemplates.swift */; };
+		3A6ABBAED23825B0F1DDA4F4 /* ScheduleItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = AC928B96348EC0C66D108F09 /* ScheduleItem.swift */; };
+		2494FDB93E23A26497774D4A /* SwimRecord.swift in Sources */ = {isa = PBXBuildFile; fileRef = 67A5FB5AF06497232737A9AB /* SwimRecord.swift */; };
+		A1F243E6F027696555DDD5AA /* AICoachModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = BBAA0AFD49BE19998EBA5366 /* AICoachModels.swift */; };
+		E7666CD3217DAB669BAA4C1C /* PlanStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1E573F1927AC5054BD683D9E /* PlanStore.swift */; };
+		6FA740C2AC34DED039010656 /* WorkoutKitService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 91829E4908582C10D073100A /* WorkoutKitService.swift */; };
+		7D208A8382E53E2C9F512490 /* HealthKitService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 19B9FFAD7EFE6BD6C9FFDD91 /* HealthKitService.swift */; };
+		95567F4AFE57A7E72D2E057F /* NotificationService.swift in Sources */ = {isa = PBXBuildFile; fileRef = B45EEAF97B3FB8364ACF05D3 /* NotificationService.swift */; };
+		7F0C29D97DE1DBF7788854E8 /* SampleSwimData.swift in Sources */ = {isa = PBXBuildFile; fileRef = FFF41633E0DF6E2EB841F211 /* SampleSwimData.swift */; };
+		8589B626550BEBD890D2BFDC /* AICoachService.swift in Sources */ = {isa = PBXBuildFile; fileRef = B7472960A8F4A3E18D2AC54B /* AICoachService.swift */; };
+		9924B2374639802DE3C8CA63 /* MetricBadge.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1C6B9A3D3192EFCAD7E2D453 /* MetricBadge.swift */; };
+		20B0B055E6E25EF46C11A482 /* AuthorizationBanner.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6060E4E72375CBA15B93893C /* AuthorizationBanner.swift */; };
+		F606F2B2A9FA60CC7A5498B4 /* PlansView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3569BC9F12312C23C6436804 /* PlansView.swift */; };
+		D1A1859DA7FDA13BA267E79C /* TemplateLibrarySheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A636565F8084E7973AC6F02 /* TemplateLibrarySheet.swift */; };
+		2DB618810168050B5E58B81E /* PlanDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AC35688292127E09F192C3EF /* PlanDetailView.swift */; };
+		7E55033E98A869601FB373A8 /* PlanEditorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 651F81E1B013C65FE7DC48C5 /* PlanEditorView.swift */; };
+		93A4CE838E9F9D4FC7ECE9C5 /* ScheduleView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9A010F088FBFD8F76DA901FA /* ScheduleView.swift */; };
+		CBAECE4A71850A8DE51A5D11 /* AddScheduleRuleSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4C26E7B2B7073F2006C5278C /* AddScheduleRuleSheet.swift */; };
+		8365A48A5EF8EDF1305EB6F2 /* HistoryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DA480960244D1AE7659DC77B /* HistoryView.swift */; };
+		1E1BF21478D88E27E7310831 /* SwimRecordDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2F8E2E78440DD8A3C75E6179 /* SwimRecordDetailView.swift */; };
+		E3EE738493D1FF12F47203F5 /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0172EDBD95A036573144544D /* OnboardingView.swift */; };
+		0F95BCE0B7A8F418446D46D8 /* SingleWorkoutCoachCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 133401977A71AE1834A7E368 /* SingleWorkoutCoachCard.swift */; };
+		530A1A76B8DC0A9E3C464BE7 /* AthleteProfileSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 442D730399BD674070D6C891 /* AthleteProfileSheet.swift */; };
+		0BF34664F1B784E980F8306C /* CoachProposalReviewSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 26CEB167CA59A3958BF20247 /* CoachProposalReviewSheet.swift */; };
+		904E3598B2630C245A8E8A40 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 1730C71A13408C8A1B4DA626 /* Assets.xcassets */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		857875C325A18D1F776773D3 /* SwimFlowApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SwimFlowApp.swift; sourceTree = "<group>"; };
+		5EA8FAD3BABFBAE0E973D5A3 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		46D97FE638DF5E031B774DA4 /* SwimStroke.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SwimStroke.swift; sourceTree = "<group>"; };
+		B5BD81A496311A822800B6D2 /* SwimPlan.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SwimPlan.swift; sourceTree = "<group>"; };
+		A5AD962C5B0DB779F497F5E6 /* SwimTemplates.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SwimTemplates.swift; sourceTree = "<group>"; };
+		AC928B96348EC0C66D108F09 /* ScheduleItem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScheduleItem.swift; sourceTree = "<group>"; };
+		67A5FB5AF06497232737A9AB /* SwimRecord.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SwimRecord.swift; sourceTree = "<group>"; };
+		BBAA0AFD49BE19998EBA5366 /* AICoachModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AICoachModels.swift; sourceTree = "<group>"; };
+		1E573F1927AC5054BD683D9E /* PlanStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlanStore.swift; sourceTree = "<group>"; };
+		91829E4908582C10D073100A /* WorkoutKitService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorkoutKitService.swift; sourceTree = "<group>"; };
+		19B9FFAD7EFE6BD6C9FFDD91 /* HealthKitService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HealthKitService.swift; sourceTree = "<group>"; };
+		B45EEAF97B3FB8364ACF05D3 /* NotificationService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationService.swift; sourceTree = "<group>"; };
+		FFF41633E0DF6E2EB841F211 /* SampleSwimData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SampleSwimData.swift; sourceTree = "<group>"; };
+		B7472960A8F4A3E18D2AC54B /* AICoachService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AICoachService.swift; sourceTree = "<group>"; };
+		1C6B9A3D3192EFCAD7E2D453 /* MetricBadge.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MetricBadge.swift; sourceTree = "<group>"; };
+		6060E4E72375CBA15B93893C /* AuthorizationBanner.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthorizationBanner.swift; sourceTree = "<group>"; };
+		3569BC9F12312C23C6436804 /* PlansView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlansView.swift; sourceTree = "<group>"; };
+		7A636565F8084E7973AC6F02 /* TemplateLibrarySheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TemplateLibrarySheet.swift; sourceTree = "<group>"; };
+		AC35688292127E09F192C3EF /* PlanDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlanDetailView.swift; sourceTree = "<group>"; };
+		651F81E1B013C65FE7DC48C5 /* PlanEditorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlanEditorView.swift; sourceTree = "<group>"; };
+		9A010F088FBFD8F76DA901FA /* ScheduleView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScheduleView.swift; sourceTree = "<group>"; };
+		4C26E7B2B7073F2006C5278C /* AddScheduleRuleSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddScheduleRuleSheet.swift; sourceTree = "<group>"; };
+		DA480960244D1AE7659DC77B /* HistoryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HistoryView.swift; sourceTree = "<group>"; };
+		2F8E2E78440DD8A3C75E6179 /* SwimRecordDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SwimRecordDetailView.swift; sourceTree = "<group>"; };
+		0172EDBD95A036573144544D /* OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingView.swift; sourceTree = "<group>"; };
+		133401977A71AE1834A7E368 /* SingleWorkoutCoachCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SingleWorkoutCoachCard.swift; sourceTree = "<group>"; };
+		442D730399BD674070D6C891 /* AthleteProfileSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AthleteProfileSheet.swift; sourceTree = "<group>"; };
+		26CEB167CA59A3958BF20247 /* CoachProposalReviewSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CoachProposalReviewSheet.swift; sourceTree = "<group>"; };
+		1730C71A13408C8A1B4DA626 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		BF5B5777A765ABC47A9B56CA /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		03E79157BD28B5BF40FEDDE7 /* SwimFlow.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = SwimFlow.entitlements; sourceTree = "<group>"; };
+		3B642BBE2711098837154099 /* Config.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Config.xcconfig; sourceTree = "<group>"; };
+		9D4028E0753B8410A829E966 /* Config.local.xcconfig.example */ = {isa = PBXFileReference; lastKnownFileType = text; path = Config.local.xcconfig.example; sourceTree = "<group>"; };
+		F6A40C9E3A49BCE5BB481CEE /* SwimFlow.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SwimFlow.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		CF5BDB0BEAFE176F9629192A /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		ADCF10F76EBF2A74473E9DC4 = {
+			isa = PBXGroup;
+			children = (
+				7367D2BFB1C6FBBA129546FD /* SwimFlow */,
+				5151B46607EBC8890D8DFCC2 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		5151B46607EBC8890D8DFCC2 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				F6A40C9E3A49BCE5BB481CEE /* SwimFlow.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		7367D2BFB1C6FBBA129546FD /* SwimFlow */ = {
+			isa = PBXGroup;
+			children = (
+				644E396D458B48494A49D67E /* App */,
+				79F7295F02FF17C557BDF0A0 /* Models */,
+				02C838C0EF586AC3E100338A /* Services */,
+				2C031C38DE04D3722C7D5EC5 /* Views */,
+				84A2E6A62BFE1EAEFBED9934 /* Resources */,
+			);
+			path = SwimFlow;
+			sourceTree = "<group>";
+		};
+		644E396D458B48494A49D67E /* App */ = {
+			isa = PBXGroup;
+			children = (
+				857875C325A18D1F776773D3 /* SwimFlowApp.swift */,
+				5EA8FAD3BABFBAE0E973D5A3 /* ContentView.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		79F7295F02FF17C557BDF0A0 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				46D97FE638DF5E031B774DA4 /* SwimStroke.swift */,
+				B5BD81A496311A822800B6D2 /* SwimPlan.swift */,
+				A5AD962C5B0DB779F497F5E6 /* SwimTemplates.swift */,
+				AC928B96348EC0C66D108F09 /* ScheduleItem.swift */,
+				67A5FB5AF06497232737A9AB /* SwimRecord.swift */,
+				BBAA0AFD49BE19998EBA5366 /* AICoachModels.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		02C838C0EF586AC3E100338A /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				1E573F1927AC5054BD683D9E /* PlanStore.swift */,
+				91829E4908582C10D073100A /* WorkoutKitService.swift */,
+				19B9FFAD7EFE6BD6C9FFDD91 /* HealthKitService.swift */,
+				B45EEAF97B3FB8364ACF05D3 /* NotificationService.swift */,
+				FFF41633E0DF6E2EB841F211 /* SampleSwimData.swift */,
+				B7472960A8F4A3E18D2AC54B /* AICoachService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		2C031C38DE04D3722C7D5EC5 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				49EB41E36CE2644DD290A3B7 /* Components */,
+				A6AFC24B94CC7190F0D0E0E9 /* Plans */,
+				A268B51AB06A24D6B95E8C2F /* Schedule */,
+				F516D217F354E36685514CCF /* History */,
+				666F4C41FC5D10CC4EA769B9 /* Onboarding */,
+				5A12A073F162D342B82BDE7C /* Coach */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		49EB41E36CE2644DD290A3B7 /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				1C6B9A3D3192EFCAD7E2D453 /* MetricBadge.swift */,
+				6060E4E72375CBA15B93893C /* AuthorizationBanner.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		A6AFC24B94CC7190F0D0E0E9 /* Plans */ = {
+			isa = PBXGroup;
+			children = (
+				3569BC9F12312C23C6436804 /* PlansView.swift */,
+				7A636565F8084E7973AC6F02 /* TemplateLibrarySheet.swift */,
+				AC35688292127E09F192C3EF /* PlanDetailView.swift */,
+				651F81E1B013C65FE7DC48C5 /* PlanEditorView.swift */,
+			);
+			path = Plans;
+			sourceTree = "<group>";
+		};
+		A268B51AB06A24D6B95E8C2F /* Schedule */ = {
+			isa = PBXGroup;
+			children = (
+				9A010F088FBFD8F76DA901FA /* ScheduleView.swift */,
+				4C26E7B2B7073F2006C5278C /* AddScheduleRuleSheet.swift */,
+			);
+			path = Schedule;
+			sourceTree = "<group>";
+		};
+		F516D217F354E36685514CCF /* History */ = {
+			isa = PBXGroup;
+			children = (
+				DA480960244D1AE7659DC77B /* HistoryView.swift */,
+				2F8E2E78440DD8A3C75E6179 /* SwimRecordDetailView.swift */,
+			);
+			path = History;
+			sourceTree = "<group>";
+		};
+		666F4C41FC5D10CC4EA769B9 /* Onboarding */ = {
+			isa = PBXGroup;
+			children = (
+				0172EDBD95A036573144544D /* OnboardingView.swift */,
+			);
+			path = Onboarding;
+			sourceTree = "<group>";
+		};
+		5A12A073F162D342B82BDE7C /* Coach */ = {
+			isa = PBXGroup;
+			children = (
+				133401977A71AE1834A7E368 /* SingleWorkoutCoachCard.swift */,
+				442D730399BD674070D6C891 /* AthleteProfileSheet.swift */,
+				26CEB167CA59A3958BF20247 /* CoachProposalReviewSheet.swift */,
+			);
+			path = Coach;
+			sourceTree = "<group>";
+		};
+		84A2E6A62BFE1EAEFBED9934 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				1730C71A13408C8A1B4DA626 /* Assets.xcassets */,
+				BF5B5777A765ABC47A9B56CA /* Info.plist */,
+				03E79157BD28B5BF40FEDDE7 /* SwimFlow.entitlements */,
+				3B642BBE2711098837154099 /* Config.xcconfig */,
+				9D4028E0753B8410A829E966 /* Config.local.xcconfig.example */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		49301F6718537CE9519014FB /* SwimFlow */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 7ADE71700E9404B10E13B577 /* Build configuration list for PBXNativeTarget "SwimFlow" */;
+			buildPhases = (
+				1CDF2F71A52B082132B04DFF /* Sources */,
+				CF5BDB0BEAFE176F9629192A /* Frameworks */,
+				C02F1309AF4906C92F1EAD44 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = SwimFlow;
+			productName = SwimFlow;
+			productReference = F6A40C9E3A49BCE5BB481CEE /* SwimFlow.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		63E700284615B9633AB81B1B /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					49301F6718537CE9519014FB = {
+						CreatedOnToolsVersion = 16.0;
+						SystemCapabilities = {
+							com.apple.HealthKit = {
+								enabled = 1;
+							};
+						};
+					};
+				};
+			};
+			buildConfigurationList = 12D04D787E90C9B967248BFD /* Build configuration list for PBXProject "SwimFlow" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = zh_CN;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+				zh_CN,
+			);
+			mainGroup = ADCF10F76EBF2A74473E9DC4;
+			productRefGroup = 5151B46607EBC8890D8DFCC2 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				49301F6718537CE9519014FB /* SwimFlow */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		C02F1309AF4906C92F1EAD44 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				904E3598B2630C245A8E8A40 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		1CDF2F71A52B082132B04DFF /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9E4B6FD96ADB2C85066B7D0F /* SwimFlowApp.swift in Sources */,
+				3BE810ABECAF14A1370D3C2C /* ContentView.swift in Sources */,
+				D20FB7A48AE52971C47E7B4C /* SwimStroke.swift in Sources */,
+				20E7C195C2D94B9364FA1916 /* SwimPlan.swift in Sources */,
+				FBEFE0F4247D92046E45DA91 /* SwimTemplates.swift in Sources */,
+				3A6ABBAED23825B0F1DDA4F4 /* ScheduleItem.swift in Sources */,
+				2494FDB93E23A26497774D4A /* SwimRecord.swift in Sources */,
+				A1F243E6F027696555DDD5AA /* AICoachModels.swift in Sources */,
+				E7666CD3217DAB669BAA4C1C /* PlanStore.swift in Sources */,
+				6FA740C2AC34DED039010656 /* WorkoutKitService.swift in Sources */,
+				7D208A8382E53E2C9F512490 /* HealthKitService.swift in Sources */,
+				95567F4AFE57A7E72D2E057F /* NotificationService.swift in Sources */,
+				7F0C29D97DE1DBF7788854E8 /* SampleSwimData.swift in Sources */,
+				8589B626550BEBD890D2BFDC /* AICoachService.swift in Sources */,
+				9924B2374639802DE3C8CA63 /* MetricBadge.swift in Sources */,
+				20B0B055E6E25EF46C11A482 /* AuthorizationBanner.swift in Sources */,
+				F606F2B2A9FA60CC7A5498B4 /* PlansView.swift in Sources */,
+				D1A1859DA7FDA13BA267E79C /* TemplateLibrarySheet.swift in Sources */,
+				2DB618810168050B5E58B81E /* PlanDetailView.swift in Sources */,
+				7E55033E98A869601FB373A8 /* PlanEditorView.swift in Sources */,
+				93A4CE838E9F9D4FC7ECE9C5 /* ScheduleView.swift in Sources */,
+				CBAECE4A71850A8DE51A5D11 /* AddScheduleRuleSheet.swift in Sources */,
+				8365A48A5EF8EDF1305EB6F2 /* HistoryView.swift in Sources */,
+				1E1BF21478D88E27E7310831 /* SwimRecordDetailView.swift in Sources */,
+				E3EE738493D1FF12F47203F5 /* OnboardingView.swift in Sources */,
+				0F95BCE0B7A8F418446D46D8 /* SingleWorkoutCoachCard.swift in Sources */,
+				530A1A76B8DC0A9E3C464BE7 /* AthleteProfileSheet.swift in Sources */,
+				0BF34664F1B784E980F8306C /* CoachProposalReviewSheet.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		877A6BA951A2EA0025A2ABE8 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		959134B361DD7E21ADEA3164 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_VERSION = 5.0;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		1E0DDAF384B911BF23BC77ED /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 3B642BBE2711098837154099 /* Config.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = SwimFlow/Resources/SwimFlow.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = SwimFlow/Resources/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_STRICT_CONCURRENCY = targeted;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		A1EFC270D4D6011185E1BD4D /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 3B642BBE2711098837154099 /* Config.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = SwimFlow/Resources/SwimFlow.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = SwimFlow/Resources/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_STRICT_CONCURRENCY = targeted;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		12D04D787E90C9B967248BFD /* Build configuration list for PBXProject "SwimFlow" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				877A6BA951A2EA0025A2ABE8 /* Debug */,
+				959134B361DD7E21ADEA3164 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		7ADE71700E9404B10E13B577 /* Build configuration list for PBXNativeTarget "SwimFlow" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1E0DDAF384B911BF23BC77ED /* Debug */,
+				A1EFC270D4D6011185E1BD4D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 63E700284615B9633AB81B1B /* Project object */;
+}

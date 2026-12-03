@@ -1,0 +1,7 @@
+// SwimFlow 默认开源构建配置（公开安全占位，请勿直接填入个人密钥或私人域名）
+// 本地自定义请复制 Config.local.xcconfig.example 为 Config.local.xcconfig（已被 .gitignore 忽略）
+
+PRODUCT_BUNDLE_IDENTIFIER = com.example.swimflow
+SWIMFLOW_AI_GATEWAY_HOST = your-swimflow-cloud.workers.dev
+
+#include? "Config.local.xcconfig"
